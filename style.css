@@ -61,3 +61,4 @@ html{scroll-behavior:smooth;scroll-padding-top:56px}
 .timeline h3{font-size:17px;margin:0 0 4px}
 .timeline p{margin:0}
 .timeline .tag{margin-bottom:2px}
+.glance li{align-content:start}
