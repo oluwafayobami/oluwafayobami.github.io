@@ -29,3 +29,28 @@ h3{margin:0 0 8px;font-size:19px}
 .chips{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .chips li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
 .foot{padding-top:24px;padding-bottom:48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--accent);color:var(--accent-text);padding:8px 12px;border-radius:6px;z-index:20}
+.skip:focus{left:8px}
+.open{margin:0 0 20px;color:var(--muted);font-weight:600}
+.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;white-space:nowrap}
+.nav a{padding:12px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600}
+.nav a:hover{color:var(--accent)}
+.glance .big{font-size:36px;line-height:1;color:var(--accent)}
+.glance b{font-size:15px}
+.glance span{font-size:14px}
+.card{transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.cs{margin:12px 0 16px;display:grid;grid-template-columns:1fr;gap:2px 16px}
+.cs dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-top:10px}
+.cs dd{margin:0}
+@media (min-width:640px){.cs{grid-template-columns:110px 1fr}.cs dt{margin-top:0;padding-top:3px}.cs dd{margin-bottom:10px}}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;gap:2px;padding-left:44px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-text);display:grid;place-items:center;font-weight:700}
+.steps span{color:var(--muted)}
+@media (min-width:640px){.steps{grid-template-columns:repeat(2,1fr)}}
